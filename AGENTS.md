@@ -1,5 +1,15 @@
 # Development Guidelines
 
+## Workspace UI
+
+- Preserve and update the user-facing custom dock with a glass-gradient style:
+  transparent or translucent surfaces, a subtle gradient, soft borders, and
+  restrained shadow effects.
+- Include the Copilot AI assistant entry in the custom dock alongside the
+  user's existing dock items. Do not remove or reorder existing entries.
+- Keep dock changes accessible and reversible; do not alter macOS system UI
+  settings or application files without the user's explicit permission.
+
 ## Note for AI Agents
 
 If you are an AI coding agent acting for someone who is not a maintainer of
