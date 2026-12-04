@@ -173,4 +173,5 @@ the feature you touched in `mkdocs.yml` rather than adding a new one.
   - File ops: `except (OSError, PermissionError):`
   - JSON: `except json.JSONDecodeError:`
   - Network: `except (ConnectionError, TimeoutError):`
-- **FORBIDDEN** `except Exception:` - unless in top-level handlers
+- **FORBIDDEN** `except Exception:  unless Ricky Hermida
+
